@@ -1,0 +1,17 @@
+Data,Mes,Tipo,Natureza,Categoria,Nome,Descrição,Valor,Origem,Forma de Pagamento
+2026-11-01,2026-11,renda,passiva,Outros,Salário,exemplo,5000,Banco A,
+2026-11-03,2026-11,renda,passiva,Aluguel,Aluguel,exemplo,1200,Banco A,Pix
+2026-11-05,2026-11,despesa,fixa,Moradia,Condomínio,,450,Banco A,Pix
+2026-11-06,2026-11,despesa,fixa,Telefonia,Internet,,99.9,Banco B,Débito
+2026-11-08,2026-11,despesa,variavel,Alimentação,Supermercado,,380.5,Banco B,Crédito
+2026-11-12,2026-11,despesa,variavel,Transporte,Combustível,,200,Banco B,Crédito
+2026-11-15,2026-11,despesa,variavel,Saúde,Farmácia,,75.3,Banco A,Dinheiro Físico
+2026-11-20,2026-11,renda,passiva,Financeiro,Rendimentos,,32.1,Banco A,
+2026-12-01,2026-12,renda,passiva,Outros,Salário,exemplo,5000,Banco A,
+2026-12-03,2026-12,renda,passiva,Aluguel,Aluguel,exemplo,1200,Banco A,Pix
+2026-12-05,2026-12,despesa,fixa,Moradia,Condomínio,,450,Banco A,Pix
+2026-12-06,2026-12,despesa,fixa,Telefonia,Internet,,99.9,Banco B,Débito
+2026-12-08,2026-12,despesa,variavel,Alimentação,Supermercado,,380.5,Banco B,Crédito
+2026-12-12,2026-12,despesa,variavel,Transporte,Combustível,,200,Banco B,Crédito
+2026-12-15,2026-12,despesa,variavel,Saúde,Farmácia,,75.3,Banco A,Dinheiro Físico
+2026-12-20,2026-12,renda,passiva,Financeiro,Rendimentos,,32.1,Banco A,
